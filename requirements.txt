@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+altair
+psutil
+python-dotenv
+sentence-transformers
