@@ -7,6 +7,7 @@ import random
 import subprocess
 from datetime import datetime, timedelta
 from typing import Tuple, List
+from dotenv import load_dotenv
 
 import pandas as pd
 import streamlit as st
